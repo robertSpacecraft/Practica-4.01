@@ -1,0 +1,15 @@
+        .contenedor {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .zona {
+            text-align: center;
+        }
+
+        img {
+            width: 150px;
+            height: auto;
+        }
